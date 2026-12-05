@@ -1,0 +1,8 @@
+# build and check output
+node_modules/
+.taste-skill/
+shots/
+tiles/
+*.log
+.DS_Store
+Thumbs.db
