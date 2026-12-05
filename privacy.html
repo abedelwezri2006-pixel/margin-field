@@ -46,6 +46,8 @@
   @media (max-width: 639px) { #how .panel { --p-h: 220px; } }
   .book__panel { background: var(--g-alt); padding: var(--s-7); border-radius: var(--r-lg); }
   @media (max-width: 639px) { .book__panel { padding: var(--s-5); } }
+  a, button, input, textarea, [tabindex] { touch-action: manipulation; }
+  html { -webkit-tap-highlight-color: transparent; }
 </style>
 </head>
 <body>
@@ -61,7 +63,7 @@
 <header class="nav nav--centre">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>Margin Field</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span><span translate="no">Margin Field</span></a>
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item">
         <a class="nav__link" href="index.html#services">Services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -119,7 +121,7 @@
     <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>Margin Field</a>
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span><span translate="no">Margin Field</span></a>
           <p class="footer__lede">Consulting for small businesses: bookkeeping, margin reviews, revenue growth and sourcing.</p>
         </div>
         <div class="span-2 footer__col"><h3>Services</h3><ul><li><a href="index.html#bookkeeping">Bookkeeping</a></li><li><a href="index.html#margins">Margin reviews</a></li><li><a href="index.html#growth">Revenue growth</a></li><li><a href="index.html#sourcing">Sourcing</a></li></ul></div>

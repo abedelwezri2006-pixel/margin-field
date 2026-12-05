@@ -52,6 +52,8 @@
   @media (max-width: 359px) { .nav:not(.is-open) .nav__actions { display: none; } .nav:not(.is-open) .nav__toggle { margin-left: auto; } }
   @media (min-width: 1024px) and (max-width: 1279px) { #how .grid > .card { grid-column: span 4; } }
   @media (min-width: 640px) and (max-width: 1023px) { #how, #who, #questions, #book { --h: 2; } }
+  a, button, input, textarea, [tabindex] { touch-action: manipulation; }
+  html { -webkit-tap-highlight-color: transparent; }
 </style>
 </head>
 <body>
@@ -67,7 +69,7 @@
 <header class="nav nav--centre">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>Margin Field</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span><span translate="no">Margin Field</span></a>
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item">
         <a class="nav__link" href="#services">Services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -123,7 +125,7 @@
       <div class="grid grid--top fill">
         <div class="span-5">
           <div class="section-head">
-            <h2 id="services-h">Four services for small firms</h2>
+            <h2 id="services-h">4 services for small firms</h2>
             <p>Take one or all four. Each is quoted after the free call, once we know the size of the job.</p>
           </div>
           <ul class="rows">
@@ -229,7 +231,7 @@
               <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
               <p class="field__error" id="f-name-err" hidden>Write your name.</p></div>
             <div class="field"><label for="f-email">Email</label>
-              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" required aria-describedby="f-email-err">
               <p class="field__error" id="f-email-err" hidden>Write an email address with an @, like name@example.com.</p></div>
             <div class="field"><label for="f-business">Business name</label>
               <input id="f-business" name="business" type="text" autocomplete="organization" required aria-describedby="f-business-err">
@@ -261,7 +263,7 @@
     <div class="closing__links">
       <div class="grid">
         <div class="span-6 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>Margin Field</a>
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span><span translate="no">Margin Field</span></a>
           <p class="footer__lede">Consulting for small businesses: bookkeeping, margin reviews, revenue growth and sourcing.</p>
         </div>
         <div class="span-3 footer__col"><h3>Services</h3><ul><li><a href="#bookkeeping">Bookkeeping</a></li><li><a href="#margins">Margin reviews</a></li><li><a href="#growth">Revenue growth</a></li><li><a href="#sourcing">Sourcing</a></li></ul></div>
